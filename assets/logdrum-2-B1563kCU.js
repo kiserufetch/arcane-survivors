@@ -1,0 +1,1 @@
+var e=``+new URL(`logdrum-2-C412GPQs.mp3`,import.meta.url).href;export{e as default};

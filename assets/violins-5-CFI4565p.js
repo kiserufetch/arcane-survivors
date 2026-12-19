@@ -1,0 +1,1 @@
+var e=``+new URL(`violins-5-CWmj0DD8.mp3`,import.meta.url).href;export{e as default};

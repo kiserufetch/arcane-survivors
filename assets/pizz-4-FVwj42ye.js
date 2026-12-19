@@ -1,0 +1,1 @@
+var e=``+new URL(`pizz-4-Bwj9xg6z.mp3`,import.meta.url).href;export{e as default};

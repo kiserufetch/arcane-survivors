@@ -1,0 +1,1 @@
+var e=``+new URL(`tuba-4-BvKhgIQm.mp3`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=``+new URL(`timpani-2-F3gWOSud.mp3`,import.meta.url).href;export{e as default};

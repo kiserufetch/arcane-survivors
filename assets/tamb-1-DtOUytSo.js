@@ -1,0 +1,1 @@
+var e=``+new URL(`tamb-1-MB-vwqOH.mp3`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=``+new URL(`tubular-2-MAjUzrTh.mp3`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=``+new URL(`flute-2-thSFs1i8.mp3`,import.meta.url).href;export{e as default};

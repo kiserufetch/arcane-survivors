@@ -1,0 +1,1 @@
+var e=``+new URL(`timproll-1-Cgw-q47O.mp3`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=``+new URL(`cello-6-CEthDQpF.mp3`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=``+new URL(`glock-2-CVSJVgfd.mp3`,import.meta.url).href;export{e as default};
